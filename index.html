@@ -1,0 +1,262 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday dear! 💕✨</title>
+
+    <!-- Google Fonts for cute typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Outfit:wght@300;400;500;600;700&family=Sacramento&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- FontAwesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Canvas Confetti Library for explosive celebrations -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Ambient Floating Background Particles -->
+    <canvas id="bgCanvas"></canvas>
+    <!-- Sound Toggle Button -->
+    <button id="musicToggle" class="music-btn" title="Toggle Magical Melody">
+      <i class="fa-solid fa-music"></i>
+      <span class="music-text">Play Melody</span>
+    </button>
+    <!-- Main Container -->
+    <div class="app-container">
+      <!-- Hero Section -->
+      <header class="hero">
+        <div class="hero-badge">
+          <span>✨ Today is All About You ✨</span>
+        </div>
+        <h1 class="hero-title">
+          Happy Birthday, <span class="highlight-name">dear</span>! 🌸
+        </h1>
+        <p class="hero-subtitle">
+          Bringing magic, love, and sunshine into every moment.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#cake-section" class="btn btn-primary"
+            ><i class="fa-solid fa-cake-candles"></i> Blow Candles</a
+          >
+          <a href="#letter-section" class="btn btn-secondary"
+            ><i class="fa-solid fa-envelope-open-text"></i> Read My Heart</a
+          >
+        </div>
+      </header>
+      <!-- Interactive Birthday Cake Section -->
+      <section id="cake-section" class="section cake-section">
+        <div class="section-header">
+          <span class="section-tag">Make a Wish</span>
+          <h2>Blow the Candles, dear 🎂</h2>
+          <p>
+            Click on the flames or press the button to blow out the candles and
+            make your secret wish!
+          </p>
+        </div>
+        <div class="cake-container">
+          <div class="cake">
+            <!-- Candles -->
+            <div class="candles-wrapper">
+              <div class="candle" data-lit="true">
+                <div class="flame"></div>
+              </div>
+              <div class="candle" data-lit="true">
+                <div class="flame"></div>
+              </div>
+              <div class="candle" data-lit="true">
+                <div class="flame"></div>
+              </div>
+            </div>
+            <!-- Cake Layers -->
+            <div class="layer layer-top">
+              <div class="drip drip1"></div>
+              <div class="drip drip2"></div>
+              <div class="drip drip3"></div>
+            </div>
+            <div class="layer layer-middle"></div>
+            <div class="layer layer-bottom"></div>
+            <div class="plate"></div>
+          </div>
+        </div>
+        <div class="cake-controls">
+          <button id="blowBtn" class="btn btn-glow">
+            <i class="fa-solid fa-wind"></i> Blow Candles & Wish!
+          </button>
+          <p id="wishMessage" class="wish-status">
+            Candles are glowing bright! ✨
+          </p>
+        </div>
+      </section>
+      <!-- Romantic Letter Section -->
+      <section id="letter-section" class="section letter-section">
+        <div class="section-header">
+          <span class="section-tag">For Your Eyes Only</span>
+          <h2>A Little Note For My Favorite Person 💌</h2>
+        </div>
+        <div class="envelope-wrapper">
+          <div class="envelope" id="envelope">
+            <div class="front flap"></div>
+            <div class="front pocket"></div>
+            <div class="letter">
+              <div class="letter-corner top-left">🌸</div>
+              <div class="letter-corner bottom-right">💖</div>
+
+              <h3 class="letter-greeting">Dearest dear,</h3>
+
+              <div class="letter-body">
+                <!-- ============================================================== -->
+                <!-- YOU CAN CUSTOMIZE / REPLACE THIS PERSONAL MESSAGE BELOW!       -->
+                <!-- ============================================================== -->
+                <p>
+                  lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  Vivamus lacinia odio 
+                </p>
+                <p>
+                  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                  Harum molestias, possimus quia impedit sint explicabo
+                  deleniti? Aliquam, quaerat repellat! Suscipit.
+                </p>
+                <p>
+                  Thank you for being the wonderful, beautiful soul that you
+                  are. Happy Birthday, dear ! 🌷✨
+                </p>
+                <!-- ============================================================== -->
+              </div>
+              <div class="letter-signature">
+                Forever Yours, <br />
+                <span class="sig-name">❤️</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="envelope-hint">
+            <button id="openEnvelopeBtn" class="btn btn-outline">
+              <i class="fa-solid fa-heart"></i> Tap to Open Envelope
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- Reasons Why You're Special Grid -->
+      <section class="section reasons-section">
+        <div class="section-header">
+          <span class="section-tag">Why I Smile Everyday</span>
+          <h2>A Few Things I Adore About You ✨</h2>
+        </div>
+        <div class="cards-grid">
+          <div class="card glass-card">
+            <div class="card-icon">🌸</div>
+            <h3>Your Pure Heart</h3>
+            <p>
+              Your kindness and gentle nature make the world a warmer and kinder
+              place for everyone around you.
+            </p>
+          </div>
+          <div class="card glass-card">
+            <div class="card-icon">✨</div>
+            <h3>Your Cute Smile</h3>
+            <p>
+              That adorable smile of yours can instantly turn my worst days into
+              bright sunny moments.
+            </p>
+          </div>
+          <div class="card glass-card">
+            <div class="card-icon">🎀</div>
+            <h3>Your Radiant Energy</h3>
+            <p>
+              The way you get excited about little things in life inspires me
+              and brings so much warmth.
+            </p>
+          </div>
+          <div class="card glass-card">
+            <div class="card-icon">🌙</div>
+            <h3>My Comfort Space</h3>
+            <p>
+              Being with you feels like home. You are my safe place, my best
+              friend, and my greatest blessing.
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- Surprise Gift Box Section -->
+      <section class="section gift-section">
+        <div class="section-header">
+          <span class="section-tag">Special Birthday Surprise</span>
+          <h2>Tap the Gift Box to Unwrap 🎁</h2>
+        </div>
+        <div class="gift-box-wrapper">
+          <div class="gift-box" id="giftBox">
+            <div class="gift-lid">
+              <div class="ribbon-v"></div>
+              <div class="ribbon-h"></div>
+              <div class="bow"></div>
+            </div>
+            <div class="gift-body">
+              <div class="ribbon-v"></div>
+              <div class="ribbon-h"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Love Coupons / Redeemable Cards Modal -->
+      <div id="giftModal" class="modal">
+        <div class="modal-content glass-card">
+          <button class="close-modal" id="closeModal">&times;</button>
+          <div class="modal-header">
+            <span class="coupon-tag">🎉 Surprise Unlocked! 🎉</span>
+            <h2>Special Birthday Coupons for dear</h2>
+            <p>Redeemable anytime with no expiration date!</p>
+          </div>
+
+          <div class="coupons-container">
+            <div class="coupon">
+              <div class="coupon-badge">VOUCHER #01</div>
+              <h4>🍦 Unlimited Ice Cream & Drive</h4>
+              <p>
+                Valid for a late night sweet treat + long drive anytime you
+                demand.
+              </p>
+            </div>
+            <div class="coupon">
+              <div class="coupon-badge">VOUCHER #02</div>
+              <h4>🤗 Infinite Bear Hugs</h4>
+              <p>
+                Instant warm embrace whenever you need extra comfort or love.
+              </p>
+            </div>
+            <div class="coupon">
+              <div class="coupon-badge">VOUCHER #03</div>
+              <h4>🎬 Movie Night Pick</h4>
+              <p>
+                You choose the movie, the snacks, and I do all the snack
+                refills!
+              </p>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-primary" onclick="triggerCelebration()">
+              <i class="fa-solid fa-sparkles"></i> Celebrate dear! 🎉
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Footer -->
+      <footer class="footer">
+        <p>
+          Made with endless love for <strong>my dear</strong> 💕 | Happy
+          Birthday!
+        </p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
